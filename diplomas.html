@@ -4,13 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mis diplomas | Aula Digital</title>
+<meta name="description" content="Aula Digital: aprende Matemáticas y Lengua con 15 niveles por materia, juegos, retos y diplomas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🎓%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-protegida>
 <header class="nav">
   <a class="logo" href="index.html">Aula<b>Digital</b></a>
   <nav><a href="index.html">Inicio</a><a href="panel.html">Mi panel</a><a href="nivel.html">Niveles</a><a href="diplomas.html">Diplomas</a></nav>
-  <a class="btn sun" href="acceso.html">Salir</a>
+  <a class="btn sun" href="acceso.html" data-salir>Salir</a>
 </header>
 <main class="wrap">
   <h1 style="font-size:clamp(2.2rem,6vw,4.5rem)">Mis diplomas</h1>
@@ -19,7 +21,7 @@
     <article class="diploma rv">
       <div class="medal">15</div>
       <p class="tag" style="margin-top:1rem">Diploma de finalización</p>
-      <h2 style="margin:1rem 0">Sofía Ramírez</h2>
+      <h2 style="margin:1rem 0"><span data-nombre-completo>Estudiante</span></h2>
       <p>completó con éxito los 15 niveles de</p>
       <h3 style="color:var(--violet)">Matemáticas</h3>
       <p style="margin-top:1rem">Expedido: 15 de diciembre de 2026<br>ID: AD-2026-000123</p>
@@ -47,5 +49,6 @@
   </div>
 </main>
 <footer>© 2026 Aula Digital</footer>
+<script type="module" src="auth.js"></script>
 </body>
 </html>

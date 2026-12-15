@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Entrar | Aula Digital</title>
+<meta name="description" content="Aula Digital: aprende Matemáticas y Lengua con 15 niveles por materia, juegos, retos y diplomas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🎓%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,7 +21,7 @@
       <a class="btn" href="#registro">Registrarme</a>
     </div>
 
-    <form class="form" id="registro" action="#" method="post">
+    <form class="form" id="registro">
       <h2>Crea tu cuenta</h2>
       <label for="n">Nombre completo</label><input id="n" name="nombre" required autocomplete="name">
       <label for="c">Correo electrónico</label><input id="c" type="email" name="correo" required autocomplete="email">
@@ -30,7 +32,7 @@
       <p style="margin-top:1.2rem"><button class="btn mint" type="submit">Crear cuenta</button></p>
     </form>
 
-    <form class="form" id="login-f" action="#" method="post">
+    <form class="form" id="login-f">
       <h2 id="login">¡Hola de nuevo!</h2>
       <label for="lc">Correo electrónico</label><input id="lc" type="email" name="correo" required autocomplete="email">
       <label for="lp">Contraseña</label><input id="lp" type="password" name="clave" required autocomplete="current-password">
@@ -38,12 +40,13 @@
       <p style="margin-top:1rem"><a href="#recuperar">¿Olvidaste tu contraseña?</a></p>
     </form>
 
-    <form class="form" id="recuperar" action="#" method="post">
+    <form class="form" id="recuperar">
       <h2>Recupera tu contraseña</h2>
       <label for="rc">Correo electrónico</label><input id="rc" type="email" name="correo" required>
       <p style="margin-top:1.2rem"><button class="btn coral" type="submit">Enviar enlace</button></p>
     </form>
   </div>
 </main>
+<script type="module" src="auth.js"></script>
 </body>
 </html>
