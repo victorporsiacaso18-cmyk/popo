@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mi panel | Aula Digital</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="index.html">Aula<b>Digital</b></a>
+  <nav><a href="index.html">Inicio</a><a href="panel.html">Mi panel</a><a href="nivel.html">Niveles</a><a href="diplomas.html">Diplomas</a></nav>
+  <a class="btn sun" href="acceso.html">Salir</a>
+</header>
+<main class="wrap">
+  <h1 style="font-size:clamp(2.2rem,6vw,4rem)">¡Hola, Sofía!</h1>
+  <p><span class="tag">3.º grado</span></p>
+
+  <div class="grid" style="margin-top:2rem">
+    <div class="card rv" style="display:flex;gap:1.2rem;align-items:center">
+      <div class="ring" style="--p:40"><span>40%</span></div>
+      <div><h3>Avance general</h3><p>12 de 30 niveles</p></div>
+    </div>
+    <div class="card c-sun rv" style="--d:1"><h3>Experiencia</h3><p style="font:800 2.6rem 'Baloo 2'">1,250 XP</p><div class="bar"><i style="--p:70%"></i></div></div>
+    <div class="card c-mint rv" style="--d:2"><h3>Racha</h3><p style="font:800 2.6rem 'Baloo 2'">6 días</p><p>¡Sigue así!</p></div>
+  </div>
+
+  <h2 class="rv" style="margin:3rem 0 1rem">Mis materias</h2>
+  <div class="grid">
+    <article class="card c-violet rv"><h3>Matemáticas</h3><p>Nivel 8 de 15</p><div class="bar" style="margin:1rem 0"><i style="--p:53%"></i></div><a class="btn sun" href="nivel.html">Continuar</a></article>
+    <article class="card c-coral rv" style="--d:1"><h3>Lengua y Comunicación</h3><p>Nivel 4 de 15</p><div class="bar" style="margin:1rem 0"><i style="--p:27%"></i></div><a class="btn sun" href="nivel.html">Continuar</a></article>
+  </div>
+
+  <h2 class="rv" style="margin:3rem 0 1rem">Logros</h2>
+  <div class="row rv"><span class="medal">1</span><span class="medal" style="background:var(--mint)">5</span><span class="medal" style="background:var(--coral);color:#fff">10</span><span class="medal" style="background:#e6e2f5;color:#8b86b3;animation:none">?</span></div>
+
+  <h2 class="rv" style="margin:3rem 0 1rem">Historial</h2>
+  <div class="card rv" style="overflow-x:auto">
+    <table>
+      <thead><tr><th>Actividad</th><th>Materia</th><th>Nota</th></tr></thead>
+      <tbody>
+        <tr><td>Quiz: Fracciones</td><td>Matemáticas</td><td>90%</td></tr>
+        <tr><td>Juego: Ordena la oración</td><td>Lengua</td><td>85%</td></tr>
+        <tr><td>Quiz: Acentos</td><td>Lengua</td><td>70%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="margin-top:2rem"><a class="btn" href="diplomas.html">Ver mis diplomas</a></p>
+</main>
+</body>
+</html>

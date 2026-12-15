@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entrar | Aula Digital</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="index.html">Aula<b>Digital</b></a>
+  <nav><a href="index.html">Inicio</a><a href="panel.html">Mi panel</a><a href="nivel.html">Niveles</a><a href="diplomas.html">Diplomas</a></nav>
+  <a class="btn sun" href="acceso.html">Entrar</a>
+</header>
+<main class="wrap" style="max-width:560px">
+  <div class="card rv">
+    <div class="tabs">
+      <a class="btn sun" href="#login">Iniciar sesión</a>
+      <a class="btn" href="#registro">Registrarme</a>
+    </div>
+
+    <form class="form" id="registro" action="#" method="post">
+      <h2>Crea tu cuenta</h2>
+      <label for="n">Nombre completo</label><input id="n" name="nombre" required autocomplete="name">
+      <label for="c">Correo electrónico</label><input id="c" type="email" name="correo" required autocomplete="email">
+      <label for="p">Contraseña</label><input id="p" type="password" name="clave" minlength="8" required autocomplete="new-password">
+      <label for="p2">Confirmar contraseña</label><input id="p2" type="password" name="clave2" minlength="8" required autocomplete="new-password">
+      <label for="g">Grado escolar</label>
+      <select id="g" name="grado" required><option value="">Elige tu grado</option><option>1.º</option><option>2.º</option><option>3.º</option><option>4.º</option><option>5.º</option><option>6.º</option></select>
+      <p style="margin-top:1.2rem"><button class="btn mint" type="submit">Crear cuenta</button></p>
+    </form>
+
+    <form class="form" id="login-f" action="#" method="post">
+      <h2 id="login">¡Hola de nuevo!</h2>
+      <label for="lc">Correo electrónico</label><input id="lc" type="email" name="correo" required autocomplete="email">
+      <label for="lp">Contraseña</label><input id="lp" type="password" name="clave" required autocomplete="current-password">
+      <p style="margin-top:1.2rem"><button class="btn" type="submit">Entrar</button></p>
+      <p style="margin-top:1rem"><a href="#recuperar">¿Olvidaste tu contraseña?</a></p>
+    </form>
+
+    <form class="form" id="recuperar" action="#" method="post">
+      <h2>Recupera tu contraseña</h2>
+      <label for="rc">Correo electrónico</label><input id="rc" type="email" name="correo" required>
+      <p style="margin-top:1.2rem"><button class="btn coral" type="submit">Enviar enlace</button></p>
+    </form>
+  </div>
+</main>
+</body>
+</html>
